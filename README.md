@@ -59,10 +59,10 @@ The TSC adopted the WG on 2026-11-17 and seated all nominees without a vote, sin
 
 | Discord | GitHub | Responsible for |
 |---|---|---|
-| colinb[APMG] | [byrcolin](https://github.com/byrcolin) | *TBD* |
-| ladyfia \| Iris | [LadyManaa](https://github.com/LadyManaa) | *TBD* |
+| colinb[APMG] | [byrcolin](https://github.com/byrcolin) | Co-Chair |
+| ladyfia \| Iris | [LadyManaa](https://github.com/LadyManaa) | Chair |
 | JT[SCB_Network] | [JT-SCB-GameDesign](https://github.com/JT-SCB-GameDesign) | *TBD* |
-| Shauna [Genome Studios] | [ShaunaGordon](https://github.com/ShaunaGordon) | *TBD* |
+| Shauna [Genome Studios] | [ShaunaGordon](https://github.com/ShaunaGordon) | Docs liaison/contribution policy writer |
 | Astin(Chogan) | [Astin-A](https://github.com/Astin-A) | *TBD* |
 
 More volunteers can join the leadership team at any later TSC meeting. No more than two leads should be from the same employer.
@@ -76,7 +76,7 @@ Each SIG can name one liaison so policy drafts reflect how that SIG actually rev
 | SIG-Platform | *TBD* | Hosts the first pilots |
 | SIG-Security | *TBD* | Reviews tool permissions and the security screening pilot; co-writes the repository defense strategy |
 | SIG-Build | *TBD* | Reviews CI cost and load |
-| SIG-Docs-Community | *TBD* | Docs and community knowledge readable by AI tools |
+| SIG-Docs-Community | Shauna [Genome Studios] | Docs and community knowledge readable by AI tools |
 | Other SIGs | *TBD* | Opt in to pilots; keep final say over their own review rules |
 
 ## How to engage
