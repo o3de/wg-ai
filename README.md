@@ -37,7 +37,7 @@ AI features in the engine itself (ML gems, in-editor assistants, AI-driven tools
 | Month | Due | Deliverable | Status |
 |---|---|---|---|
 | 1 | 2026/12/23 | WG formed: leadership confirmed, repo created, weekly meetings running | In progress |
-| 2 | 2027/01/23 | **AI contribution policy v1** presented to the TSC for ratification | Not started |
+| 2 | 2027/01/23 | **AI contribution policy v1** presented to the TSC for ratification | In progress |
 | 2–4 | 2026/12/23 to 2027/03/23 | Pilots: AI review and triage labeling in SIG-Platform repos, then volunteer SIGs, with baseline metrics recorded before each starts | Not started |
 | 5 | 2027/04/23 | Pilot report: what to adopt project-wide, what to drop, and what it costs (including bring-your-own-AI) | Not started |
 | 6 | 2027/05/23 | **SIG-AI charter** presented to the TSC. The WG closes when the TSC accepts it or decides not to form SIG-AI | Not started |
