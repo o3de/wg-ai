@@ -20,19 +20,15 @@ The agenda for each meeting is an [issue in this repository](https://github.com/
 
 The note taker commits notes to [notes/](notes/readme.md) as `YYYY-MM-DD-WG-AI-meeting.md` and links them from the agenda issue.
 
-| Date | Agenda | Notes |
-|---|---|---|
-| 2026-11-23 | | [Notes](notes/2026-11-23-WG-AI-meeting.md) |
-
 ## Standing meeting items
 
-1. [o3de/wg-ai: Issues](https://github.com/o3de/wg-ai/issues)
-2. [o3de/wg-ai: Pull Requests](https://github.com/o3de/wg-ai/pulls)
-3. [AI contribution policy draft](../policy/readme.md): status against the month-2 target (2027/01/23)
-4. [Pilots](../pilots/readme.md): status, metrics and SIG opt-ins
-5. Tooling and AI credit requests
-6. SIG liaison updates
-7. Report back to the TSC
+1. General Discussion
+2. SIG liaison updates
+3. Recap last meeting / left over agenda items first
+4. [o3de/wg-ai: Issues](https://github.com/o3de/wg-ai/issues)
+5. [o3de/wg-ai: Pull Requests](https://github.com/o3de/wg-ai/pulls)
+6. [AI contribution policy draft](../policy/readme.md): status against the month-2 target (2027/01/23)
+7. [Pilots](../pilots/readme.md): status, metrics and SIG opt-ins
 
 # General Resources
 
